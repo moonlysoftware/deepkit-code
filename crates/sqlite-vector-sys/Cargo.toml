@@ -13,4 +13,4 @@ path = "src/lib.rs"
 cc = "1.2"
 
 [dependencies]
-libsqlite3-sys = { version = "0.38.2", features = ["bundled"] }
+libsqlite3-sys = { version = "0.39.0", features = ["bundled"] }
