@@ -36,7 +36,7 @@ base64 = "0.22.1"
 blake3 = "1.8.2"
 clap = { version = "4.5.60", features = ["derive"] }
 figment = { version = "0.10.19", features = ["env", "toml"] }
-gix = { version = "0.87.1", default-features = false, features = ["index", "sha1", "sha256", "blob-diff"] }
+gix = { version = "0.90.0", default-features = false, features = ["index", "sha1", "sha256", "blob-diff"] }
 globset = "0.4.18"
 regex = "=1.13.1"
 half = "2.7.1"
